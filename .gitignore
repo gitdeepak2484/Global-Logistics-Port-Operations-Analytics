@@ -65,3 +65,7 @@ excel submission/Global_Logistics_Cleaned_Data.xlsx
 
 # Private script-generated cleaned dataset
 python submission/Global_Logistics_Cleaned_Data_from_Script.xlsx
+
+**/Global_Logistics_Raw_data.xlsx
+**/Global_Logistics_Cleaned_Data.xlsx
+**/Global_Logistics_Cleaned_Data_from_Script.xlsx
