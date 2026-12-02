@@ -1,0 +1,67 @@
+
+# ==========================================
+# GLOBAL LOGISTICS PROJECT - GIT IGNORE
+# ==========================================
+
+# Raw and processed datasets - NEVER PUBLISH
+data/raw/
+data/processed/
+data/
+
+# Excel temporary and lock files
+~$*.xlsx
+~$*.xls
+~$*.xlsm
+
+# Python cache files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter temporary files
+*.log
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
+*.temp
+
+# IDE settings
+.vscode/
+.idea/
+
+# Local database and backup files
+*.bak
+*.mdf
+*.ldf
+
+# Temporary exports
+exports/
+temp/
+tmp/
+
+# Private Global Logistics Excel datasets
+excel submission/Global_Logistics_Raw_data.xlsx
+excel submission/Global_Logistics_Cleaned_Data.xlsx
+
+# Private script-generated cleaned dataset
+python submission/Global_Logistics_Cleaned_Data_from_Script.xlsx
